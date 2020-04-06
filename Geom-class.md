@@ -29,7 +29,20 @@ Several functions are available for comparisons of geom objects:
 - __check_same_atoms__, __check_same_units__ will raise errors if the atoms or units, respectively, are not the same
 - __have_same_atoms__, __have_same_units__ will return a boolean. It also allows for comparison to non-geom objects (e.g. strings) and returns False in case. 
 
-- **==* and **!=** allow for comparison of type, unit, atoms, coords. the default threshold for coords is 1e-6, but can be changed.
+- **==** and **!=** allow for comparison of type, unit, atoms, coords. the default threshold for coords is 1e-6, but can be changed.
 ```
  g.__eq__(g2,thresh=1e-05)
+```
+## Other operations
+# Print and repr
+The **\__str\__** and **\__repr\__** functions can be called explicitly or when the object is printed or called. Explicit calling allows to specify the desired number of decimal digits and the desired spacing.
+
+**\__repr\__** always ignores g.identifier, **\__str\__** prints it by default but can also ignore it (set identifier=False).
+```
+ g.__str__(identifier=False, spacing=5, decimals=7)
+```
+# Unit conversion
+The unit of a geom object can be changed. This avoid unit errors.
+```
+ g.change_coord_unit("au")
 ```
