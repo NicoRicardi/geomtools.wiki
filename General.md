@@ -20,6 +20,7 @@ Geom objects store the following:
 ### Plane object
 Plane object stores the following:
 - **A,B,C,D**: parameters for the plane equation in the form Ax + By + Cz + D = 0
+
 NB. Unit tracking and conversion is not implemented for planes yet.
 
 ## Submodules
