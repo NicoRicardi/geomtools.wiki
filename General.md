@@ -25,16 +25,16 @@ NB. Unit tracking and conversion is not implemented for planes yet.
 ## Submodules
 The module is divided in:
 - **geom.py** contains the geom and plane classes, their method functions and exception classes
-- **geom_io.py" contains all input-output functions 
+- **geom_io.py"** contains all input-output functions 
 - **transformations.py** contains all transformation-related functions (translation, rotation, etc...)
 - **fragments.py** contains all fragment-related function (fragment combination, detection, etc...)
 
 All method functions apply changes directly to the object, while standard function return a changed copy of the object.
 e.g.
-'''
+
+```
 g = geom("O", np.array([0.0, 0.0, 0.0]))
 g2 = transformations.transl(g, np.array([1.0, 2.0, 3.0])
-''' 
-
+```
 
 
