@@ -33,8 +33,16 @@ All method functions apply changes directly to the object, while standard functi
 e.g.
 
 ```
-g = geom("O", np.array([0.0, 0.0, 0.0]))
-g2 = transformations.transl(g, np.array([1.0, 2.0, 3.0])
+In [1]: g = geom("O", np.array([0.0, 0.0, 0.0]))
+In [2]: g2 = transformations.transl(g, np.array([1.0, 2.0, 3.0])
+In [3]: g
+Out[3]: O    0.000000    0.000000    0.000000 
+In [4]: g2
+Out[4]: O    1.000000    2.000000    3.000000
+In [5]: g.transl(np.array([1.0, 2.0, 3.0])
+In [6]: g
+Out[6]: O    1.000000    2.000000    3.000000
+
 ```
 
 
